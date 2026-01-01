@@ -1,6 +1,7 @@
 {
   "mappings": [
 <<<<<<< HEAD
+<<<<<<< HEAD
     "/content/aem-boilerplate/:/",
     "/content/aem-boilerplate/configuration:/.helix/config.json",
     "/content/aem-boilerplate/metadata:/metadata.json"
@@ -14,5 +15,13 @@
     "/content/",
     "/content/dam/"
 >>>>>>> 5a9ff94 (Initial commit)
+=======
+    "/content/new-form-eds/:/",
+    "/content/new-form-eds/configuration:/.helix/config.json",
+    "/content/new-form-eds/metadata:/metadata.json"
+  ],
+  "includes": [
+    "/content/new-form-eds/"
+>>>>>>> 0c4ab90 (Update paths.json)
   ]
 }
