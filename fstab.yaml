@@ -1,5 +1,11 @@
 mountpoints:
   /:
+<<<<<<< HEAD
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
     type: "markup"
     suffix: ".html"
+=======
+  url: https://https://author-p33952-e122403.adobeaemcloud.com//bin/franklin.delivery/EHYPER-Raymond/new-form-eds/main
+  type: "markup"
+  suffix: ".html"
+>>>>>>> c2c7e23 (Create fstab.yaml)
